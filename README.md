@@ -1,19 +1,19 @@
-# 🎵 ConcertRAG – Microservice App for Managing and Querying Tour Documents with RAG
+# ConcertRAG – Microservice App for Managing and Querying Tour Documents with RAG
 
 **ConcertRAG** is a microservices-based demo application that enables users to add, store, and query information about concerts using **Retrieval-Augmented Generation (RAG)**. The project is built to showcase full-stack skills, including backend architecture, vector databases, and NLP integration.
 
 ---
 
-## 🧩 Microservices Overview
+## Microservices Overview
 
 The backend is composed of three main FastAPI microservices, with a separate React frontend:
 
-### 🔐 Gateway Service
+### Gateway Service
 - Acts as the entry point for the application.
 - Handles authentication and routes requests to appropriate backend services.
 - Communicates with other services via HTTP.
 
-### 📥 Ingestion Service
+### Ingestion Service
 - Validates incoming documents to ensure they are relevant to the concert tour domain by checking for domain-specific keywords.
 
 -Generates a concise summary of the document content if it passes validation.
@@ -22,7 +22,7 @@ The backend is composed of three main FastAPI microservices, with a separate Rea
 
 - Returns the generated summary as a confirmation of successful ingestion.
 
-### 🧠 RAG Service
+### RAG Service
 - Accepts natural language questions related to concert information.
 
 - Uses vector embeddings to retrieve relevant document summaries from the Qdrant database.
@@ -32,14 +32,14 @@ The backend is composed of three main FastAPI microservices, with a separate Rea
 - Returns both the generated answer and the source context to the user.
 ---
 
-## 🖼️ Frontend
+## Frontend
 
 - Built with **React + Vite**.
 - Allows users to register/login, add concerts, and query the system.
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python + FastAPI** – backend microservices
 - **React + Vite** – frontend
